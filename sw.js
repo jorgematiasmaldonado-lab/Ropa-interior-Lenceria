@@ -6,7 +6,7 @@
  * Los DATOS de la app (ventas, productos, etc.) NO se guardan acá,
  * sino en IndexedDB, y no se borran al actualizar.
  */
-const VERSION = 'v1.2.0';
+const VERSION = 'v1.2.1';
 const CACHE = `lenceria-app-${VERSION}`;
 
 const ARCHIVOS = [

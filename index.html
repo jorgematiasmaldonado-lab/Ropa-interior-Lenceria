@@ -10,9 +10,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   <!-- Seguridad: política de contenido. Solo se cargan archivos propios de la app.
-       La conexión a dolarapi.com se usará (opcional) para sugerir la cotización del dólar. -->
+       La conexión a dolarapi.com se usará (opcional) para sugerir la cotización del dólar.
+       firestore.googleapis.com: registro anónimo de uso para el Panel JMM. -->
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://dolarapi.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://dolarapi.com https://firestore.googleapis.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
 
   <title>Ropa Interior & Lencería</title>
@@ -87,5 +88,7 @@
   </nav>
 
   <noscript><p class="cargando">Esta app necesita JavaScript activado.</p></noscript>
+  <!-- Panel JMM: registro anónimo de uso (visitas y errores) -->
+  <script src="jmm-tracker.js" data-app="lenceria" defer></script>
 </body>
 </html>
